@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关衣衣加油学英语</title>
+    <link rel="stylesheet" href="style.css?v=14">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 首页 - 用户选择 -->
+        <div id="home-page" class="page active">
+            <div class="home-content">
+                <h1 class="title">关衣衣加油学英语</h1>
+                <p class="subtitle">欢迎来到英语学习世界！</p>
+                <div class="user-selector">
+                    <button class="user-btn guanyiyi" onclick="selectUser('guanyiyi')">
+                        <div class="avatar">👧</div>
+                        <div class="name">关衣衣</div>
+                        <div class="desc">记录学习进度</div>
+                    </button>
+                    <button class="user-btn guest" onclick="selectUser('guest')">
+                        <div class="avatar">👤</div>
+                        <div class="name">游客</div>
+                        <div class="desc">不记录进度</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 书册选择页 -->
+        <div id="books-page" class="page">
+            <div class="header">
+                <button class="back-btn" onclick="goHome()">🏠</button>
+                <h2>选择书册</h2>
+                <div class="user-info" id="current-user"></div>
+            </div>
+            <div class="books-container" id="books-container"></div>
+        </div>
+
+        <!-- 单元选择页 -->
+        <div id="units-page" class="page">
+            <div class="header">
+                <button class="back-btn" onclick="goBackToBooks()">📚</button>
+                <h2 id="book-title"></h2>
+            </div>
+            <div class="units-container" id="units-container"></div>
+        </div>
+
+        <!-- 单词学习页 -->
+        <div id="words-page" class="page">
+            <div class="header">
+                <button class="back-btn" onclick="goBackToUnits()">📖</button>
+                <h2 id="unit-title"></h2>
+            </div>
+            <div class="words-container" id="words-container"></div>
+            <div class="progress-info" id="progress-info"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

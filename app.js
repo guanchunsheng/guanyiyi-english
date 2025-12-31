@@ -405,7 +405,7 @@ function renderCurrentWord() {
             <div style="text-align: center; padding: 40px; color: #999;">
                 <div style="font-size: 3rem; margin-bottom: 20px;">📝</div>
                 <p>该单元暂无单词数据</p>
-                <p style="font-size: 0.9rem; margin-top: 10px;">请在 english-data.json 文件中配置单词数据</p>
+                <p style="font-size: 0.9rem; margin-top: 10px;">请在 english-data.txt 文件中配置单词数据</p>
             </div>
         `;
         document.getElementById('progress-info').innerHTML = '';
